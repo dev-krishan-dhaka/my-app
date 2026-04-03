@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Git files
+.git
+.gitignore
+
+# Docker files (optional)
+Dockerfile
+.dockerignore
+
+# Environment variables (VERY IMPORTANT ⚠️)
+.env
+.env.*
+
+# Build output
+dist
+build
+coverage
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Temporary files
+*.tmp
+*.log
